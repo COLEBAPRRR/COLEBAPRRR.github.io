@@ -218,7 +218,7 @@ window.catalogItems = [
     {
         "id": 152,
         "name": "StatTrak AK-47 | Neon Rider + Guns",
-        "price": "$45",
+        "price": "Sold",
         "desc": "Total skins price: 370$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
