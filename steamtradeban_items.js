@@ -2844,5 +2844,126 @@ window.catalogItems = [
             2
         ],
         "img": "images/Screenshot_393.png"
+    },
+    {
+        "id": 395,
+        "name": "Ursus Knife | Blue Steel (Battle-Scarred)",
+        "price": "$25",
+        "desc": "Total skins price: 95$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_395.png"
+    },
+    {
+        "id": 396,
+        "name": "Hand Wraps | Duct Tape + Guns",
+        "price": "$15",
+        "desc": "Total skins price: 55$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_396.png"
+    },
+    {
+        "id": 397,
+        "name": "Survival Knife | Stained + Gloves + Guns",
+        "price": "$65",
+        "desc": "Total skins price: 255$\nOriginal Email+Steam log:pass",
+        "cats": [
+            1,
+            3
+        ],
+        "img": "images/Screenshot_397.png"
+    },
+    {
+        "id": 398,
+        "name": "Nomad Knife | Stained + Gloves + Guns",
+        "price": "$60",
+        "desc": "Total skins price: 240$\nOriginal Email+Steam log:pass",
+        "cats": [
+            1,
+            3
+        ],
+        "img": "images/Screenshot_398.png"
+    },
+    {
+        "id": 399,
+        "name": "Skeleton Knife | Blue Steel + Guns",
+        "price": "$125",
+        "desc": "Total skins price: 505$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            4
+        ],
+        "img": "images/Screenshot_399.png"
+    },
+    {
+        "id": 400,
+        "name": "Sport Gloves | Blaze (Well-Worn)",
+        "price": "$30",
+        "desc": "Total skins price: 115$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_400.png"
+    },
+    {
+        "id": 401,
+        "name": "Paracord Knife | Damascus Steel (Minimal Wear)",
+        "price": "$15",
+        "desc": "Total skins price: 65$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_401.png"
+    },
+    {
+        "id": 402,
+        "name": "Hand Wraps | Badlands + Guns",
+        "price": "$40",
+        "desc": "Total skins price: 170$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_402.png"
+    },
+    {
+        "id": 403,
+        "name": "StatTrak™ Gut Knife | Black Laminate (Battle-Scarred)",
+        "price": "$20",
+        "desc": "Total skins price: 70$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_403.png"
+    },
+    {
+        "id": 404,
+        "name": "MAC-10 | Neon Rider (Minimal Wear)",
+        "price": "$45",
+        "desc": "Total skins price: 180$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_404.png"
+    },
+    {
+        "id": 405,
+        "name": "Huntsman Knife | Forest DDPAT + Guns",
+        "price": "$15",
+        "desc": "Total skins price: 55$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_405.png"
     }
 ];
