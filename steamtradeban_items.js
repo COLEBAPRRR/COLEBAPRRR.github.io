@@ -626,7 +626,7 @@ window.catalogItems = [
     {
         "id": 189,
         "name": "Flip Knife | Autotronic + Gloves",
-        "price": "$250",
+        "price": "Sold",
         "desc": "Total skins price: 1370$\nOriginal Email+Steam log:pass",
         "cats": [
             1,
@@ -2771,7 +2771,7 @@ window.catalogItems = [
     {
         "id": 386,
         "name": "M9 Bayonet | Black Laminate + Guns",
-        "price": "$210",
+        "price": "Sold",
         "desc": "Total skins price: 705$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2826,7 +2826,7 @@ window.catalogItems = [
     {
         "id": 392,
         "name": "Paracord Knife | Case Hardened + Guns",
-        "price": "$45",
+        "price": "Sold",
         "desc": "Total skins price: 170$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2870,7 +2870,7 @@ window.catalogItems = [
     {
         "id": 397,
         "name": "Survival Knife | Stained + Gloves + Guns",
-        "price": "$65",
+        "price": "Sold",
         "desc": "Total skins price: 255$\nOriginal Email+Steam log:pass",
         "cats": [
             1,
@@ -2881,7 +2881,7 @@ window.catalogItems = [
     {
         "id": 398,
         "name": "Nomad Knife | Stained + Gloves + Guns",
-        "price": "$60",
+        "price": "Sold",
         "desc": "Total skins price: 240$\nOriginal Email+Steam log:pass",
         "cats": [
             1,
@@ -2914,7 +2914,7 @@ window.catalogItems = [
     {
         "id": 401,
         "name": "Paracord Knife | Damascus Steel (Minimal Wear)",
-        "price": "$15",
+        "price": "Sold",
         "desc": "Total skins price: 65$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2936,7 +2936,7 @@ window.catalogItems = [
     {
         "id": 403,
         "name": "StatTrak™ Gut Knife | Black Laminate (Battle-Scarred)",
-        "price": "$20",
+        "price": "Sold",
         "desc": "Total skins price: 70$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2958,7 +2958,7 @@ window.catalogItems = [
     {
         "id": 405,
         "name": "Huntsman Knife | Forest DDPAT + Guns",
-        "price": "$15",
+        "price": "Sold",
         "desc": "Total skins price: 55$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
