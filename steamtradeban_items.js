@@ -604,7 +604,7 @@ window.catalogItems = [
     {
         "id": 187,
         "name": "Bayonet | Doppler (Phase 2)",
-        "price": "$300",
+        "price": "Sold",
         "desc": "Total skins price: 1370$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
