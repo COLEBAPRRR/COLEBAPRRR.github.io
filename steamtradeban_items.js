@@ -2965,5 +2965,49 @@ window.catalogItems = [
             2
         ],
         "img": "images/Screenshot_405.png"
+    },
+    {
+        "id": 406,
+        "name": "Falchion Knife | Stained + Guns",
+        "price": "$25",
+        "desc": "Total skins price: 105$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_406.png"
+    },
+    {
+        "id": 407,
+        "name": "StatTrak™ Kukri Knife | Blue Steel (Minimal Wear)",
+        "price": "$30",
+        "desc": "Total skins price: 110$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_407.png"
+    },
+    {
+        "id": 408,
+        "name": "Kukri Knife | Slaughter + Guns",
+        "price": "$40",
+        "desc": "Total skins price: 170$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_408.png"
+    },
+    {
+        "id": 409,
+        "name": "Stiletto Knife | Blue Steel + Guns",
+        "price": "$70",
+        "desc": "Total skins price: 275$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            3
+        ],
+        "img": "images/Screenshot_409.png"
     }
 ];
