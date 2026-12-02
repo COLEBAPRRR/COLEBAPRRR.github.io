@@ -2672,7 +2672,7 @@ window.catalogItems = [
     {
         "id": 376,
         "name": "Gut Knife | Boreal Forest + Guns",
-        "price": "$25",
+        "price": "Sold",
         "desc": "Total skins price: 100$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
