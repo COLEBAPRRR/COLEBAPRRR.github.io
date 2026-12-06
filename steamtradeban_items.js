@@ -2969,7 +2969,7 @@ window.catalogItems = [
     {
         "id": 406,
         "name": "Falchion Knife | Stained + Guns",
-        "price": "$25",
+        "price": "Sold",
         "desc": "Total skins price: 105$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2991,7 +2991,7 @@ window.catalogItems = [
     {
         "id": 408,
         "name": "Kukri Knife | Slaughter + Guns",
-        "price": "$40",
+        "price": "Sold",
         "desc": "Total skins price: 170$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
