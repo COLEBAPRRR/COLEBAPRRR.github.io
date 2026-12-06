@@ -3056,8 +3056,8 @@ window.catalogItems = [
     },
     {
         "id": 415,
-        "name": "StatTrak™ Butterfly Knife | Boreal Forest + Guns",
-        "price": "$175",
+        "name": "StatTrak™ Butterfly Knife | Boreal Forest",
+        "price": "$190",
         "desc": "Total skins price: 585$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
