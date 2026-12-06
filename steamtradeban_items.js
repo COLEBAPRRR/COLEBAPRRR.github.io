@@ -3009,5 +3009,71 @@ window.catalogItems = [
             3
         ],
         "img": "images/Screenshot_409.png"
+    },
+    {
+        "id": 411,
+        "name": "Ursus Knife | Case Hardened (Minimal Wear)",
+        "price": "$30",
+        "desc": "Total skins price: 120$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_411.png"
+    },
+    {
+        "id": 412,
+        "name": "StatTrak™ M9 Bayonet | Autotronic + Guns",
+        "price": "$455",
+        "desc": "Total skins price: 1520$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            5
+        ],
+        "img": "images/Screenshot_412.png"
+    },
+    {
+        "id": 413,
+        "name": "Driver Gloves | Lunar Weave (Battle-Scarred)",
+        "price": "$20",
+        "desc": "Total skins price: 90$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_413.png"
+    },
+    {
+        "id": 414,
+        "name": "Shadow Daggers | Night (Battle-Scarred)",
+        "price": "$10",
+        "desc": "Total skins price: 45$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_414.png"
+    },
+    {
+        "id": 415,
+        "name": "StatTrak™ Butterfly Knife | Boreal Forest + Guns",
+        "price": "$175",
+        "desc": "Total skins price: 585$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            4
+        ],
+        "img": "images/Screenshot_415.png"
+    },
+    {
+        "id": 416,
+        "name": "Karambit | Safari Mesh + Gloves + Guns",
+        "price": "$195",
+        "desc": "Total skins price: 655$\nOriginal Email+Steam log:pass",
+        "cats": [
+            1,
+            4
+        ],
+        "img": "images/Screenshot_416.png"
     }
 ];
