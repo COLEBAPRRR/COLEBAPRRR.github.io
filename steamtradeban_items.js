@@ -2694,7 +2694,7 @@ window.catalogItems = [
     {
         "id": 379,
         "name": "Falchion Knife | Boreal Forest + Guns",
-        "price": "$30",
+        "price": "Sold",
         "desc": "Total skins price: 130$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3013,7 +3013,7 @@ window.catalogItems = [
     {
         "id": 411,
         "name": "Ursus Knife | Case Hardened (Minimal Wear)",
-        "price": "$30",
+        "price": "Sold",
         "desc": "Total skins price: 120$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3057,7 +3057,7 @@ window.catalogItems = [
     {
         "id": 415,
         "name": "StatTrak™ Butterfly Knife | Boreal Forest",
-        "price": "$190",
+        "price": "Sold",
         "desc": "Total skins price: 585$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3068,7 +3068,7 @@ window.catalogItems = [
     {
         "id": 416,
         "name": "Karambit | Safari Mesh + Gloves + Guns",
-        "price": "$195",
+        "price": "Sold",
         "desc": "Total skins price: 655$\nOriginal Email+Steam log:pass",
         "cats": [
             1,
