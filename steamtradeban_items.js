@@ -124,7 +124,7 @@ window.catalogItems = [
     {
         "id": 113,
         "name": "AWP | Containment Breach+Guns",
-        "price": "$47",
+        "price": "$40",
         "desc": "Total skins price: 310$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -802,7 +802,7 @@ window.catalogItems = [
     {
         "id": 205,
         "name": "Hand Wraps | Desert Shamagh",
-        "price": "$15",
+        "price": "$10",
         "desc": "Total skins price: 65$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -879,7 +879,7 @@ window.catalogItems = [
     {
         "id": 212,
         "name": "Broken Fang Gloves | Unhinged",
-        "price": "$20",
+        "price": "$10",
         "desc": "Total skins price: 75$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -967,7 +967,7 @@ window.catalogItems = [
     {
         "id": 220,
         "name": "Gut Knife | Urban Masked",
-        "price": "$50",
+        "price": "$40",
         "desc": "Total skins price: 180$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2661,7 +2661,7 @@ window.catalogItems = [
     {
         "id": 375,
         "name": "Moto Gloves | POW! + Guns",
-        "price": "$110",
+        "price": "$70",
         "desc": "Total skins price: 435$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2683,7 +2683,7 @@ window.catalogItems = [
     {
         "id": 377,
         "name": "Moto Gloves | Transport (Field-Tested)",
-        "price": "$15",
+        "price": "$10",
         "desc": "Total skins price: 60$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2694,7 +2694,7 @@ window.catalogItems = [
     {
         "id": 379,
         "name": "Falchion Knife | Boreal Forest + Guns",
-        "price": "$35",
+        "price": "$30",
         "desc": "Total skins price: 130$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2727,7 +2727,7 @@ window.catalogItems = [
     {
         "id": 382,
         "name": "StatTrak™ AK-47 | Legion of Anubis (Field-Tested)",
-        "price": "$20",
+        "price": "$12",
         "desc": "Total skins price: 80$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2738,7 +2738,7 @@ window.catalogItems = [
     {
         "id": 383,
         "name": "Driver Gloves | Crimson Weave + Guns",
-        "price": "$55",
+        "price": "$35",
         "desc": "Total skins price: 220$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2837,7 +2837,7 @@ window.catalogItems = [
     {
         "id": 393,
         "name": "Hand Wraps | CAUTION! (Well-Worn)",
-        "price": "$40",
+        "price": "$25",
         "desc": "Total skins price: 165$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2859,7 +2859,7 @@ window.catalogItems = [
     {
         "id": 396,
         "name": "Hand Wraps | Duct Tape + Guns",
-        "price": "$15",
+        "price": "$10",
         "desc": "Total skins price: 55$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2903,7 +2903,7 @@ window.catalogItems = [
     {
         "id": 400,
         "name": "Sport Gloves | Blaze (Well-Worn)",
-        "price": "$30",
+        "price": "$20",
         "desc": "Total skins price: 115$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2925,7 +2925,7 @@ window.catalogItems = [
     {
         "id": 402,
         "name": "Hand Wraps | Badlands + Guns",
-        "price": "$40",
+        "price": "$25",
         "desc": "Total skins price: 170$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2947,7 +2947,7 @@ window.catalogItems = [
     {
         "id": 404,
         "name": "MAC-10 | Neon Rider (Minimal Wear)",
-        "price": "$45",
+        "price": "$25",
         "desc": "Total skins price: 180$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3024,7 +3024,7 @@ window.catalogItems = [
     {
         "id": 412,
         "name": "StatTrak™ M9 Bayonet | Autotronic + Guns",
-        "price": "$455",
+        "price": "$443",
         "desc": "Total skins price: 1520$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3035,7 +3035,7 @@ window.catalogItems = [
     {
         "id": 413,
         "name": "Driver Gloves | Lunar Weave (Battle-Scarred)",
-        "price": "$20",
+        "price": "$12",
         "desc": "Total skins price: 90$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3046,7 +3046,7 @@ window.catalogItems = [
     {
         "id": 414,
         "name": "Shadow Daggers | Night (Battle-Scarred)",
-        "price": "$10",
+        "price": "$15",
         "desc": "Total skins price: 45$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
