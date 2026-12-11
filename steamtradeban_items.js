@@ -3075,5 +3075,60 @@ window.catalogItems = [
             4
         ],
         "img": "images/Screenshot_416.png"
+    },
+    {
+        "id": 417,
+        "name": "StatTrak™ Falchion Knife | Ultraviolet (Field-Tested)",
+        "price": "$25",
+        "desc": "Total skins price: 100$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_417.png"
+    },
+    {
+        "id": 418,
+        "name": "StatTrak™ Gut Knife | Slaughter (Minimal Wear)",
+        "price": "$35",
+        "desc": "Total skins price: 140$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_418.png"
+    },
+    {
+        "id": 419,
+        "name": "StatTrak™ Kukri Knife | Case Hardened + Guns",
+        "price": "$35",
+        "desc": "Total skins price: 145$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_419.png"
+    },
+    {
+        "id": 420,
+        "name": "StatTrak™ Stiletto Knife | Ultraviolet (Minimal Wear)",
+        "price": "$70",
+        "desc": "Total skins price: 275$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            3
+        ],
+        "img": "images/Screenshot_420.png"
+    },
+    {
+        "id": 421,
+        "name": "Huntsman Knife | Forest DDPAT (Field-Tested)",
+        "price": "$15",
+        "desc": "Total skins price: 50$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_421.png"
     }
 ];
