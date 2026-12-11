@@ -1627,7 +1627,7 @@ window.catalogItems = [
     {
         "id": 280,
         "name": "Flip Knife | Black Laminate",
-        "price": "$50",
+        "price": "Sold",
         "desc": "Total skins price: 195$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2265,7 +2265,7 @@ window.catalogItems = [
     {
         "id": 338,
         "name": "Flip Knife | Slaughter",
-        "price": "$90",
+        "price": "Sold",
         "desc": "Total skins price: 390$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2606,7 +2606,7 @@ window.catalogItems = [
     {
         "id": 370,
         "name": "StatTrak™ Flip Knife | Case Hardened (Minimal Wear)",
-        "price": "$65",
+        "price": "Sold",
         "desc": "Total skins price: 435$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2980,7 +2980,7 @@ window.catalogItems = [
     {
         "id": 407,
         "name": "StatTrak™ Kukri Knife | Blue Steel (Minimal Wear)",
-        "price": "$30",
+        "price": "Sold",
         "desc": "Total skins price: 110$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
