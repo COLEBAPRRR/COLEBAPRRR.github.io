@@ -802,7 +802,7 @@ window.catalogItems = [
     {
         "id": 205,
         "name": "Hand Wraps | Desert Shamagh",
-        "price": "$10",
+        "price": "Sold",
         "desc": "Total skins price: 65$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -879,7 +879,7 @@ window.catalogItems = [
     {
         "id": 212,
         "name": "Broken Fang Gloves | Unhinged",
-        "price": "$10",
+        "price": "Sold",
         "desc": "Total skins price: 75$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2683,7 +2683,7 @@ window.catalogItems = [
     {
         "id": 377,
         "name": "Moto Gloves | Transport (Field-Tested)",
-        "price": "$10",
+        "price": "Sold",
         "desc": "Total skins price: 60$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2859,7 +2859,7 @@ window.catalogItems = [
     {
         "id": 396,
         "name": "Hand Wraps | Duct Tape + Guns",
-        "price": "$10",
+        "price": "Sold",
         "desc": "Total skins price: 55$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3035,7 +3035,7 @@ window.catalogItems = [
     {
         "id": 413,
         "name": "Driver Gloves | Lunar Weave (Battle-Scarred)",
-        "price": "$12",
+        "price": "Sold",
         "desc": "Total skins price: 90$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3046,7 +3046,7 @@ window.catalogItems = [
     {
         "id": 414,
         "name": "Shadow Daggers | Night (Battle-Scarred)",
-        "price": "$15",
+        "price": "Sold",
         "desc": "Total skins price: 45$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3123,7 +3123,7 @@ window.catalogItems = [
     {
         "id": 421,
         "name": "Huntsman Knife | Forest DDPAT (Field-Tested)",
-        "price": "$15",
+        "price": "Sold",
         "desc": "Total skins price: 50$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
