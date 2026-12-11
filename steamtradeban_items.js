@@ -3023,7 +3023,7 @@ window.catalogItems = [
     },
     {
         "id": 412,
-        "name": "StatTrak™ M9 Bayonet | Autotronic + Guns",
+        "name": "ST™ M9 Bayonet | Autotronic + Karambit",
         "price": "$443",
         "desc": "Total skins price: 1520$\nOriginal Email+Steam log:pass",
         "cats": [
