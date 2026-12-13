@@ -2397,7 +2397,7 @@ window.catalogItems = [
     {
         "id": 350,
         "name": "P90 | Asiimov",
-        "price": "$45",
+        "price": "Sold",
         "desc": "Total skins price: 485$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2727,7 +2727,7 @@ window.catalogItems = [
     {
         "id": 382,
         "name": "StatTrak™ AK-47 | Legion of Anubis (Field-Tested)",
-        "price": "$12",
+        "price": "Sold",
         "desc": "Total skins price: 80$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2903,7 +2903,7 @@ window.catalogItems = [
     {
         "id": 400,
         "name": "Sport Gloves | Blaze (Well-Worn)",
-        "price": "$20",
+        "price": "Sold",
         "desc": "Total skins price: 115$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2947,7 +2947,7 @@ window.catalogItems = [
     {
         "id": 404,
         "name": "MAC-10 | Neon Rider (Minimal Wear)",
-        "price": "$25",
+        "price": "Sold",
         "desc": "Total skins price: 180$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
