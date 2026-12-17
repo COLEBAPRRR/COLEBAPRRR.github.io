@@ -692,7 +692,7 @@ window.catalogItems = [
     {
         "id": 195,
         "name": "Stiletto Knife | Safari Mesh",
-        "price": "$50",
+        "price": "Sold",
         "desc": "Total skins price: 230$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2848,7 +2848,7 @@ window.catalogItems = [
     {
         "id": 395,
         "name": "Ursus Knife | Blue Steel (Battle-Scarred)",
-        "price": "$25",
+        "price": "Sold",
         "desc": "Total skins price: 95$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3024,7 +3024,7 @@ window.catalogItems = [
     {
         "id": 412,
         "name": "ST™ M9 Bayonet | Autotronic + Karambit",
-        "price": "$443",
+        "price": "Sold",
         "desc": "Total skins price: 1520$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
