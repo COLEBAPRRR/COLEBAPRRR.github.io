@@ -124,7 +124,7 @@ window.catalogItems = [
     {
         "id": 113,
         "name": "AWP | Containment Breach+Guns",
-        "price": "$40",
+        "price": "Sold",
         "desc": "Total skins price: 310$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -967,7 +967,7 @@ window.catalogItems = [
     {
         "id": 220,
         "name": "Gut Knife | Urban Masked",
-        "price": "$40",
+        "price": "Sold",
         "desc": "Total skins price: 180$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
