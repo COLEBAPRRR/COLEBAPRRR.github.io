@@ -3130,5 +3130,27 @@ window.catalogItems = [
             2
         ],
         "img": "images/Screenshot_421.png"
+    },
+    {
+        "id": 422,
+        "name": "Sport Gloves | Creme Pinstripe + Guns",
+        "price": "$20",
+        "desc": "Total skins price: 80$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_422.png"
+    },
+    {
+        "id": 423,
+        "name": "Paracord Knife | Crimson Web + Gloves + Guns",
+        "price": "$90",
+        "desc": "Total skins price: 315$\nOriginal Email+Steam log:pass",
+        "cats": [
+            1,
+            3
+        ],
+        "img": "images/Screenshot_423.png"
     }
 ];
