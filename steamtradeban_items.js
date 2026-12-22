@@ -300,7 +300,7 @@ window.catalogItems = [
     {
         "id": 160,
         "name": "Stiletto Knife | Ultraviolet + Knives",
-        "price": "$99",
+        "price": "Sold",
         "desc": "Total skins price: 700$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -934,7 +934,7 @@ window.catalogItems = [
     {
         "id": 217,
         "name": "Stiletto Knife | Ultraviolet",
-        "price": "$100",
+        "price": "Sold",
         "desc": "Total skins price: 580$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2595,7 +2595,7 @@ window.catalogItems = [
     {
         "id": 369,
         "name": "Falchion Knife | Gamma Doppler (Factory New)",
-        "price": "$75",
+        "price": "Sold",
         "desc": "Total skins price: 305$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
