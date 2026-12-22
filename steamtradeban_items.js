@@ -3145,7 +3145,7 @@ window.catalogItems = [
     {
         "id": 423,
         "name": "Paracord Knife | Crimson Web + Gloves + Guns",
-        "price": "$90",
+        "price": "Sold",
         "desc": "Total skins price: 315$\nOriginal Email+Steam log:pass",
         "cats": [
             1,
