@@ -824,7 +824,7 @@ window.catalogItems = [
     {
         "id": 207,
         "name": "Bowie Knife | Safari Mesh",
-        "price": "$55",
+        "price": "Sold",
         "desc": "Total skins price: 540$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3079,7 +3079,7 @@ window.catalogItems = [
     {
         "id": 417,
         "name": "StatTrak™ Falchion Knife | Ultraviolet (Field-Tested)",
-        "price": "$25",
+        "price": "Sold",
         "desc": "Total skins price: 100$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
