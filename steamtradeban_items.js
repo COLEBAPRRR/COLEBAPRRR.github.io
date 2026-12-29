@@ -2122,7 +2122,7 @@ window.catalogItems = [
     {
         "id": 325,
         "name": "P250 | See Ya Later",
-        "price": "$40",
+        "price": "Sold",
         "desc": "Total skins price: 360$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2276,7 +2276,7 @@ window.catalogItems = [
     {
         "id": 339,
         "name": "M4A4 | Asiimov",
-        "price": "$40",
+        "price": "Sold",
         "desc": "Total skins price: 365$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3156,7 +3156,7 @@ window.catalogItems = [
     {
         "id": 424,
         "name": "Gut Knife | Rust Coat (Battle-Scarred)",
-        "price": "$15",
+        "price": "Sold",
         "desc": "Total skins price: 45$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3211,7 +3211,7 @@ window.catalogItems = [
     {
         "id": 429,
         "name": "StatTrak™ Paracord Knife | Rust Coat (Battle-Scarred)",
-        "price": "$15",
+        "price": "Sold",
         "desc": "Total skins price: 60$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
