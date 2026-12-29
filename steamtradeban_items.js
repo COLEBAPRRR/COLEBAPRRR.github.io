@@ -2837,7 +2837,7 @@ window.catalogItems = [
     {
         "id": 393,
         "name": "Hand Wraps | CAUTION! (Well-Worn)",
-        "price": "$25",
+        "price": "$20",
         "desc": "Total skins price: 165$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
