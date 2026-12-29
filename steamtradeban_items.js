@@ -3152,5 +3152,71 @@ window.catalogItems = [
             3
         ],
         "img": "images/Screenshot_423.png"
+    },
+    {
+        "id": 424,
+        "name": "Gut Knife | Rust Coat (Battle-Scarred)",
+        "price": "$15",
+        "desc": "Total skins price: 45$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_424.png"
+    },
+    {
+        "id": 425,
+        "name": "StatTrak™ Paracord Knife | Case Hardened (Field-Tested)",
+        "price": "$35",
+        "desc": "Total skins price: 145$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_425.png"
+    },
+    {
+        "id": 426,
+        "name": "Falchion Knife | Case Hardened + Guns",
+        "price": "$40",
+        "desc": "Total skins price: 155$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_426.png"
+    },
+    {
+        "id": 427,
+        "name": "StatTrak™ Stiletto Knife | Night Stripe + Guns",
+        "price": "$60",
+        "desc": "Total skins price: 235$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            3
+        ],
+        "img": "images/Screenshot_427.png"
+    },
+    {
+        "id": 428,
+        "name": "StatTrak™ Paracord Knife | Doppler (Factory New)",
+        "price": "$75",
+        "desc": "Total skins price: 295$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            3
+        ],
+        "img": "images/Screenshot_428.png"
+    },
+    {
+        "id": 429,
+        "name": "StatTrak™ Paracord Knife | Rust Coat (Battle-Scarred)",
+        "price": "$15",
+        "desc": "Total skins price: 60$\nOriginal Email+Steam log:pass",
+        "cats": [
+            0,
+            2
+        ],
+        "img": "images/Screenshot_429.png"
     }
 ];
