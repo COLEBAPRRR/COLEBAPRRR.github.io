@@ -3156,7 +3156,7 @@ window.catalogItems = [
     {
         "id": 424,
         "name": "Gut Knife | Rust Coat (Battle-Scarred)",
-        "price": "$10",
+        "price": "$15",
         "desc": "Total skins price: 45$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
