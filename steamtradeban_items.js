@@ -2661,7 +2661,7 @@ window.catalogItems = [
     {
         "id": 375,
         "name": "Moto Gloves | POW! + Guns",
-        "price": "$70",
+        "price": "$50",
         "desc": "Total skins price: 435$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -2925,7 +2925,7 @@ window.catalogItems = [
     {
         "id": 402,
         "name": "Hand Wraps | Badlands + Guns",
-        "price": "$25",
+        "price": "$20",
         "desc": "Total skins price: 170$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
@@ -3134,7 +3134,7 @@ window.catalogItems = [
     {
         "id": 422,
         "name": "Sport Gloves | Creme Pinstripe + Guns",
-        "price": "$20",
+        "price": "$10",
         "desc": "Total skins price: 80$\nOriginal Email+Steam log:pass",
         "cats": [
             0,
